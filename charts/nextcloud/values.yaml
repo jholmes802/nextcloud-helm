@@ -595,6 +595,8 @@ redis:
     repository: bitnamilegacy/redis
   auth:
     enabled: true
+    # Username for redis authentication
+    user:
     password: "changeme"
     # name of an existing secret with Redis® credentials (instead of auth.password), must be created ahead of time
     existingSecret: ""
@@ -993,7 +995,7 @@ metrics:
   image:
     registry: docker.io
     repository: xperimental/nextcloud-exporter
-    tag: 0.9.1
+    tag: 0.9.2
     pullPolicy: IfNotPresent
     # pullSecrets:
     #   - myRegistrKeySecretName
